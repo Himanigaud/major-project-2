@@ -1,0 +1,12 @@
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+vector_store/saved_index/*
+!vector_store/saved_index/.gitkeep
+reports/*
+!reports/.gitkeep
+.DS_Store

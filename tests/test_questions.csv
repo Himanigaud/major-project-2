@@ -1,0 +1,22 @@
+question,expected_source,expected_keyword,answerable
+How many days of annual leave does an employee get per year?,Policy.pdf | 4,18,yes
+How is attendance calculated?,Policy.pdf | 3,days present,yes
+What are the standard working hours?,Policy.pdf | 2,9:30,yes
+How many work from home days are allowed per week?,Policy.pdf | 2,two days,yes
+How many days of paid sick leave are provided?,Policy.pdf | 5,8 days,yes
+When is a medical certificate required?,Policy.pdf | 5,two consecutive,yes
+How long is maternity leave?,Policy.pdf | 6,26 weeks,yes
+What happens after three late arrivals in a month?,Policy.pdf | 3,half-day,yes
+How many unused annual leave days can be carried forward?,Policy.pdf | 4,10,yes
+How often must passwords be changed?,Policy.pdf | 8,90 days,yes
+Where can harassment complaints be reported?,Policy.pdf | 7,icc@acme.example,yes
+When are salaries paid?,Handbook.pdf | 3,last working day,yes
+How often are performance reviews held?,Handbook.pdf | 4,twice,yes
+What is the annual learning budget?,Handbook.pdf | 5,25000,yes
+What is the notice period after probation?,Handbook.pdf | 6,60 days,yes
+How long is the probation period?,Handbook.pdf | 2,six months,yes
+In which cities are the offices located?,Handbook.pdf | 1,Pune,yes
+Who is the company CEO?,Not available,,no
+What is the company's annual revenue?,Not available,,no
+Does the company offer gym membership?,Not available,,no
+What is the dress code for Fridays?,Not available,,no
